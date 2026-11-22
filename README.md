@@ -49,7 +49,7 @@ The **Machine Learning** section provides a series of tutorials focused on **tim
 - Data exploration, cleaning, and preparation
 - Feeding processed data into machine learning models
 
-It covers a range of models, from **ARIMA** to **Transformers**, with step-by-step guides and detailed explanations.
+It covers a range of models, from **ARIMA** to **Transformers**, with step-by-step guides and detailed explanations..
 
 Explore more [**here**](/Machine%20Learning/README.md).
 
